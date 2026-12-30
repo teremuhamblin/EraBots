@@ -1,0 +1,4 @@
+# Dépendances légères pour CI et démarrage
+python-dotenv
+loguru
+rich
