@@ -2,20 +2,20 @@
 
 # ⚡ EraBots
 
-- v2.1.0
+- v2.3.0
 
    - **Quantum‑Era Multi‑Bot Framework**
 
 ---
 
->⚡📄⚡ EraBots v2.1.0 est une refonte majeure du framework multi‑bots conçu pour l’ère moderne des systèmes distribués, IA et automatisation.  
+>⚡📄⚡ EraBots v2.3.0 est une refonte majeure du framework multi‑bots conçu pour l’ère moderne des systèmes distribués, IA et automatisation.  
 Cette version introduit un moteur entièrement reconstruit, un EventBus interne, des sessions persistantes, un dispatch intelligent et une architecture prête pour le realtime.
 
 ---
 
-### 🚀 Nouveautés v2.1.0
+### 🚀 Nouveautés v2.3.0
 
-#### 🧠 Moteur EraEngine v2.1.0
+#### 🧠 Moteur EraEngine v2.3.0
 
 ```text
 - Dispatch parallèle des bots  
@@ -47,7 +47,7 @@ Cette version introduit un moteur entièrement reconstruit, un EventBus interne,
 - Préparation pour les sessions enrichies v2.1  
 ```
 
-#### 🤖 Bots compatibles v2.1.0
+#### 🤖 Bots compatibles v2.3.0
 
 >Tous les bots ont été mis à jour pour supporter :
 
@@ -64,9 +64,9 @@ Cette version introduit un moteur entièrement reconstruit, un EventBus interne,
 - VoiceAgent  
 - SandboxBot  
 
-#### 🧩 main.py v2.1.0
+#### 🧩 main.py v2.3.0
 ```text
-- Intégration du moteur v2.1.0  
+- Intégration du moteur v2.3.0  
 - Intégration EventBus  
 - Intégration SessionManager  
 - Dispatch intelligent  
@@ -79,7 +79,7 @@ Cette version introduit un moteur entièrement reconstruit, un EventBus interne,
 EraBots/
 │
 ├── core/
-│   ├── engine.py          # Moteur EraEngine v2.1.0
+│   ├── engine.py          # Moteur EraEngine v2.3.0
 │   ├── eventbus.py        # Réseau interne d’événements
 │   └── session.py         # Sessions persistantes
 │
@@ -103,7 +103,7 @@ EraBots/
 python main.py
 ```
 
-### 🧩 Ajouter un bot (v2.1.0)
+### 🧩 Ajouter un bot (v2.3.0)
 
 ```python
 class MyBot:
@@ -125,7 +125,7 @@ engine.register(MyBot())
 
 ```text
 - Architecture multi‑bots
-- Moteur EraEngine v2.1.0
+- Moteur EraEngine v2.3.0
 - EventBus interne
 - Sessions persistantes
 - Dispatch parallèle
@@ -180,21 +180,21 @@ engine.register(MyBot())
 
 ### 📜 CHANGELOG (Résumé)
 
->v2.1.0
-- Nouveau moteur EraEngine v2.1.0  
+>v2.3.0
+- Nouveau moteur EraEngine v2.3.0  
 - EventBus ajouté  
 - Sessions persistantes  
 - Dispatch parallèle  
 - Handoff intelligent  
 - Architecture Realtime‑Ready  
 - Mise à jour complète des bots  
-- Documentation v2.1.0 ajoutée  
+- Documentation v2.3.0 ajoutée  
 
 ---
 
 ---
 
-## 🚀 Version v2.1.0
+## 🚀 Version v2.3.0
 
 Refonte professionnelle : bannière SVG, licence MIT, gouvernance complète, agent Copilot, workflows CI/CodeQL/Pages, dépendances cœur légères (`requirements-core.txt`).
 
@@ -205,3 +205,10 @@ flowchart LR
     E --> S[Sessions]
     E --> A[modules/ bots]
 ```
+
+---
+
+## 📦 Versions v2.2.0 / v2.3.0
+
+- v2.2.0 : amélioration professionnelle de tous les fichiers
+- v2.3.0 : logiciel Windows `.exe` (PyInstaller) et Linux `.deb`, publiés dans GitHub Packages / Releases
