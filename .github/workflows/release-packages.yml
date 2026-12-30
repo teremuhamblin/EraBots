@@ -1,0 +1,26 @@
+name: Release Packages
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: {}
+permissions: {contents: write, packages: write}
+jobs:
+  windows-exe:
+    name: Windows EXE
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --name EraBots main.py
+      - uses: actions/upload-artifact@v4
+        with: {name: EraBots-windows, path: dist/EraBots.exe}
+  linux-deb:
+    name: Linux DEB
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash packaging/build-deb.sh
+      - uses: actions/upload-artifact@v4
+        with: {name: EraBots-linux, path: dist/*.deb}
