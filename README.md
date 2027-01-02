@@ -212,3 +212,10 @@ flowchart LR
 
 - v2.2.0 : amélioration professionnelle de tous les fichiers
 - v2.3.0 : logiciel Windows `.exe` (PyInstaller) et Linux `.deb`, publiés dans GitHub Packages / Releases
+
+## 🛡️ Fiabilité de l'EventBus
+
+- Chaque événement porte un identifiant unique : un consommateur qui le reçoit deux fois doit pouvoir l'ignorer sans effet de bord (idempotence).
+- Borner la taille des files par bot et définir la politique de saturation (rejet, abandon du plus ancien, ou pause du producteur) plutôt que de laisser la mémoire croître.
+- Appliquer un timeout à chaque handoff entre agents et journaliser l'expiration avec l'identifiant de session.
+- Isoler l'échec d'un bot : une exception dans un handler ne doit ni arrêter le dispatch des autres bots ni perdre l'historique des événements.
